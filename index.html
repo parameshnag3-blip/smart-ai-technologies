@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SMART AI TECHNOLOGIES — building practical, human-focused AI products and digital solutions.">
+  <title>SMART AI TECHNOLOGIES | Build What Matters</title>
+  <style>
+    :root{--bg:#080b14;--panel:#111827;--text:#f5f7ff;--muted:#a7b0c4;--line:rgba(255,255,255,.12);--cyan:#69e5ff;--violet:#9b8cff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 75% 0%,rgba(90,75,210,.22),transparent 34%),radial-gradient(ellipse at 10% 25%,rgba(0,190,220,.12),transparent 30%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,11,20,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:.08em;font-size:14px}.brand span{color:var(--cyan)}
+    .links{display:flex;gap:25px;color:var(--muted);font-size:13px}.links a:hover{color:white}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px;border-radius:9px}
+    .hero{padding:105px 0 90px;min-height:590px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px}
+    .eyebrow{color:var(--cyan);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+    h1{font-size:clamp(42px,6vw,76px);line-height:1.04;letter-spacing:-.055em;margin:20px 0}
+    h1 em{font-style:normal;background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:18px;color:var(--muted);max-width:620px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn{padding:13px 20px;border-radius:10px;font-weight:700;font-size:14px;border:1px solid var(--line);display:inline-block}
+    .primary{background:linear-gradient(100deg,#66dff5,#9b8cff);color:#07101a;border:0}.btn:hover{transform:translateY(-2px)}
+    .orb{width:min(360px,80vw);aspect-ratio:1;border-radius:50%;margin:auto;position:relative;background:radial-gradient(circle at 35% 30%,rgba(105,229,255,.9),rgba(88,94,210,.3) 28%,rgba(17,24,39,.2) 62%,transparent 70%);filter:drop-shadow(0 0 60px rgba(100,120,255,.25))}
+    .orb:before,.orb:after{content:"";position:absolute;inset:8%;border:1px solid rgba(105,229,255,.4);border-radius:50%;transform:rotateX(65deg) rotateZ(25deg)}
+    .orb:after{transform:rotateX(65deg) rotateZ(-35deg);border-color:rgba(155,140,255,.5)}
+    section{padding:78px 0;border-top:1px solid var(--line)}
+    .section-head{max-width:650px;margin-bottom:35px}.section-head h2{font-size:clamp(30px,4vw,46px);line-height:1.12;letter-spacing:-.04em;margin:10px 0}
+    .section-head p,.card p{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{padding:26px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border-radius:18px;min-height:210px}
+    .icon{font-size:24px}.card h3{margin:18px 0 8px;font-size:19px}
+    .vision{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+    .statement{font-size:clamp(28px,4vw,43px);line-height:1.2;letter-spacing:-.04em}
+    .note{border-left:2px solid var(--cyan);padding:8px 0 8px 20px;color:var(--muted)}
+    .cta{border:1px solid var(--line);border-radius:22px;padding:42px;background:linear-gradient(120deg,rgba(105,229,255,.12),rgba(155,140,255,.12))}
+    footer{padding:30px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:75px 0 60px;gap:20px}.orb{width:220px}.grid{grid-template-columns:1fr}.vision{grid-template-columns:1fr}.links{display:none;position:absolute;top:72px;left:0;right:0;padding:20px 5%;background:#0b1020;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap"><nav>
+    <a class="brand" href="#home">SMART <span>AI</span> TECHNOLOGIES</a>
+    <div class="links" id="links"><a href="#about">About</a><a href="#products">Products</a><a href="#vision">Vision</a><a href="#contact">Contact</a></div>
+    <button class="menu" onclick="document.getElementById('links').classList.toggle('open')">Menu</button>
+  </nav></div>
+</header>
+<main>
+  <div class="wrap">
+    <section class="hero" id="home" style="border:0">
+      <div>
+        <div class="eyebrow">Technology • Intelligence • Innovation</div>
+        <h1>Build a smarter<br><em>tomorrow.</em></h1>
+        <p class="lead">We are building practical, human-focused AI products and digital solutions designed to make everyday work simpler, faster and more accessible.</p>
+        <div class="actions"><a class="btn primary" href="#products">Explore our direction</a><a class="btn" href="#about">Discover our vision</a></div>
+      </div>
+      <div class="orb" aria-hidden="true"></div>
+    </section>
+
+    <section id="about">
+      <div class="section-head"><div class="eyebrow">Who we are</div><h2>Ideas into useful technology.</h2><p>SMART AI TECHNOLOGIES is an emerging technology initiative focused on learning, researching and developing useful AI-powered products. We believe good technology should solve real problems.</p></div>
+    </section>
+
+    <section id="products">
+      <div class="section-head"><div class="eyebrow">What we're building</div><h2>Our areas of exploration.</h2><p>We will validate real needs before launching products. These are our initial focus areas, not claims of already-launched services.</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">✦</div><h3>AI Assistants</h3><p>Exploring helpful AI tools that support people with everyday tasks, learning and productivity.</p></article>
+        <article class="card"><div class="icon">◈</div><h3>Smart Platforms</h3><p>Designing simple digital platforms that connect people, information and useful services.</p></article>
+        <article class="card"><div class="icon">⌘</div><h3>Applied AI Research</h3><p>Testing practical ideas and responsible ways to apply AI to real-world challenges.</p></article>
+      </div>
+    </section>
+
+    <section id="vision">
+      <div class="vision">
+        <div><div class="eyebrow">Our vision</div><p class="statement">Make powerful technology more useful and accessible to everyone.</p></div>
+        <div class="note">We are starting with research, focused experiments and a small first product. Our long-term ambition is to grow into a trusted technology company through real value, honest execution and continuous improvement.</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="cta">
+        <div class="eyebrow">Let's build what matters</div>
+        <h2 style="font-size:clamp(30px,4vw,44px);margin:12px 0">The journey starts with one useful idea.</h2>
+        <p style="color:var(--muted);max-width:620px">Have a problem worth solving or an idea to explore? Get in touch as our public contact details are added.</p>
+        <span class="btn">Contact details coming soon</span>
+      </div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap foot"><span>© 2026 SMART AI TECHNOLOGIES. All rights reserved.</span><span>Built with purpose. Growing through innovation.</span></div></footer>
+<script>
+  document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('links').classList.remove('open')));
+</script>
+</body>
+</html>
